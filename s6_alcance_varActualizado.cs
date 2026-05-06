@@ -1,12 +1,14 @@
-int cont =100;
+
+int cont = 100; // variable main
 cont ++;
-contar();
-contar();
-contar();
+Contar();
+Contar();
+Contar();
 Console.WriteLine("var Main: " + cont);
-void contar()
+
+void Contar()
 {
     int cont = 0;
-    cont++;
+    cont++; //suma 1 a la variable local cont
     Console.WriteLine("var funcion:  " + cont);
 }
