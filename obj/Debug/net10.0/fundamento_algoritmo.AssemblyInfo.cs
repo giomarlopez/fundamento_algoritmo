@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("fundamento_algoritmo")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+afae8ed7f461761f550ac655d9ac61c2c90d59b9")]
 [assembly: System.Reflection.AssemblyProductAttribute("fundamento_algoritmo")]
 [assembly: System.Reflection.AssemblyTitleAttribute("fundamento_algoritmo")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

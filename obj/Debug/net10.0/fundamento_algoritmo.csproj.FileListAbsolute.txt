@@ -2,3 +2,4 @@ D:\GIOMAR LOPEZ\UPN\FUNDAMENTOS DE ALGORITMOS\fundamento_algoritmos_2026\fundame
 D:\GIOMAR LOPEZ\UPN\FUNDAMENTOS DE ALGORITMOS\fundamento_algoritmos_2026\fundamento_algoritmo\fundamento_algoritmo\obj\Debug\net10.0\fundamento_algoritmo.AssemblyInfoInputs.cache
 D:\GIOMAR LOPEZ\UPN\FUNDAMENTOS DE ALGORITMOS\fundamento_algoritmos_2026\fundamento_algoritmo\fundamento_algoritmo\obj\Debug\net10.0\fundamento_algoritmo.AssemblyInfo.cs
 D:\GIOMAR LOPEZ\UPN\FUNDAMENTOS DE ALGORITMOS\fundamento_algoritmos_2026\fundamento_algoritmo\fundamento_algoritmo\obj\Debug\net10.0\fundamento_algoritmo.csproj.CoreCompileInputs.cache
+D:\GIOMAR LOPEZ\UPN\FUNDAMENTOS DE ALGORITMOS\fundamento_algoritmos_2026\fundamento_algoritmo\fundamento_algoritmo\obj\Debug\net10.0\fundamento_algoritmo.sourcelink.json
